@@ -50,4 +50,4 @@ Remove all notifications from observer
 2. Evoke the needed method
 ```objective-c
 [ZAGUNotification <method name>];
-``
+```
