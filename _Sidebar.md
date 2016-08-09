@@ -11,7 +11,7 @@
 
 ### Utilities References
 [ZAGUtilities](ZAGUtilities)
-* [ZAGUColor](ZAGUtilities)
+* [ZAGUColor](ZAGUColor)
 * [ZAGUDate](ZAGUtilities)
 * [ZAGUImage](ZAGUtilities)
 * [ZAGUNumber](ZAGUtilities)
