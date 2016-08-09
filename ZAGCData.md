@@ -1,4 +1,4 @@
-Import all core data classes and entity headers
+Keep all core data classes and entity headers
 
 ```objective-c
 //Core Methods
