@@ -3,6 +3,7 @@
 
 ### Core Data References
 [ZAGCData](#)
+* [ZAGCoreData](ZAGCoreData)
 
 ### Protocol References
 [ZAGCardDelegate](#)
