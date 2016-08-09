@@ -4,8 +4,8 @@
 
 This is the primary viewController class for the **ZAG iOS App**
 
-It by default handles the `-registerForNotifications` and `-prefersStatusBarHidden` evocation as also the `+stopAllNotifications:` in the controller dealloc.
->See [ZAGUNotification](#) for more information on `+stopAllNotifications:`
+It by default handles the `-registerForNotifications` and `-prefersStatusBarHidden` evocation as also the `ZAGUNotification +stopAllNotifications:` in the controller dealloc.
+
 
 ***
 
