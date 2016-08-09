@@ -6,15 +6,6 @@ Handle all color related actions
 
 ***
 
-## Private constants
-* **ZAGColorRed** - Color Red from ZAG pallet
-* **ZAGColorGreen** - Color Green from ZAG pallet
-* **ZAGColorYellow** - Color Yellow from ZAG pallet
-* **ZAGColorPurple** - Color Purple from ZAG pallet
-* **ZAGColorPurpleLight** - Color Purple Light from ZAG pallet
-
-***
-
 ## Public methods
 * Colors
   * + greenColor
