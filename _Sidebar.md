@@ -12,7 +12,7 @@
 ### Utilities References
 [ZAGUtilities](ZAGUtilities)
 * [ZAGUColor](ZAGUColor)
-* [ZAGUDate](ZAGUtilities)
+* [ZAGUDate](ZAGUDate)
 * [ZAGUImage](ZAGUtilities)
 * [ZAGUNumber](ZAGUtilities)
 * [ZAGUNotification](ZAGUNotification)
