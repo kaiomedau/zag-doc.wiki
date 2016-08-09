@@ -12,10 +12,10 @@
 ***
 
 ## Public methods
-* **+ notification:observer:selector:**
-* **+ notify:**
-* **+ stopNotification:observer:**
-* **+ stopAllNotifications:**
+* + notification:observer:selector:
+* + notify:
+* + stopNotification:observer:
+* + stopAllNotifications:
 
 Register notification for a given observer
 ```objective-c
