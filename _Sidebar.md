@@ -1,5 +1,5 @@
 ### Classes References
-[ZAGCardDelegate](ZAGViewController)
+[ZAGViewController](ZAGViewController)
 
 ### Core Data References
 [ZAGCData](#)
