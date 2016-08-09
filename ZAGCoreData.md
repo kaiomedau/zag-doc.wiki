@@ -1,5 +1,4 @@
 ```objective-c
-#import <Foundation/Foundation.h>
 @interface ZAGCoreData : NSObject
 ```
 
