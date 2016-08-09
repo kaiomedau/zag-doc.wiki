@@ -1,5 +1,4 @@
 ```objective-c
-#import "ZAGUtility.h"
 @interface ZAGUNotification : ZAGUtility
 ```
 
