@@ -1,5 +1,4 @@
 ```objective-c
-#import "ZAGViewController.h"
 @interface ZAGViewController : UIViewController
 ```
 
