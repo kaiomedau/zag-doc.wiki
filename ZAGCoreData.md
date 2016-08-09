@@ -5,11 +5,11 @@
 ***
 
 ## Public methods
-- **+sharedInstance**
-- **-initManagedDocument:**
-- **-mainContext**
-- **-save**
-- **-rowCount:**
+- +sharedInstance
+- -initManagedDocument:
+- -mainContext
+- -save
+- -rowCount:
 
 ***
 
