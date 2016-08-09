@@ -15,4 +15,4 @@
 * [ZAGUDate](#)
 * [ZAGUImage](#)
 * [ZAGUNumber](#)
-* [ZAGUNotification](#)
+* [ZAGUNotification](ZAGUNotification)
