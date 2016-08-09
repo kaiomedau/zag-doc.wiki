@@ -24,3 +24,19 @@ Handle notification registering. Called from controller `-viewDidLoad` method.
 ```objective-c
 - (void)registerForNotifications;
 ```
+
+***
+
+## Usage
+#### registerForNotifications
+To register custom notifications just declare the `registerForNotifications` method in the controller class
+```objective-c
+- (void)registerForNotifications{
+    [super registerForNotifications]; //Evoke superClass
+
+    //Add keyboard notifications
+    [ZAGUNotification notification:UIKeyboardWillShowNotification observer:self selector:@selector(keyboardWillShow:)];
+    [ZAGUNotification notification:UIKeyboardWillHideNotification observer:self selector:@selector(keyboardWillHide:)];
+}
+```
+>Check [ZAGUNotification](ZAGUNotification) page for more info on ZAG notifications
