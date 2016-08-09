@@ -10,7 +10,7 @@
 [ZAGSelectorDelegate](#)
 
 ### Utilities References
-[ZAGUtilities](#)
+[ZAGUtilities](ZAGUtilities)
 * [ZAGUColor](#)
 * [ZAGUDate](#)
 * [ZAGUImage](#)
