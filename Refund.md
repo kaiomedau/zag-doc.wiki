@@ -18,6 +18,26 @@ Status of a refund
 @interface Refund : NSManagedObject
 ```
 
+## CoreData Properties
+```objective-c
+@property (nullable, nonatomic, retain) NSDecimalNumber *amount;
+@property (nullable, nonatomic, retain) NSString *attachment;
+@property (nullable, nonatomic, retain) NSString *comment;
+@property (nullable, nonatomic, retain) NSDate *dateCreate;
+@property (nullable, nonatomic, retain) NSDate *dateDelivery;
+@property (nullable, nonatomic, retain) NSDate *dateRefund;
+@property (nullable, nonatomic, retain) NSDate *dateUpdate;
+@property (nullable, nonatomic, retain) NSNumber *id;
+@property (nullable, nonatomic, retain) NSString *rejectionReason;
+@property (nullable, nonatomic, retain) NSString *status;
+@property (nullable, nonatomic, retain) NSString *type;
+@property (nullable, nonatomic, retain) NSString *uuid;
+@property (nullable, nonatomic, retain) NSNumber *month;
+@property (nullable, nonatomic, retain) NSNumber *year;
+@property (nullable, nonatomic, retain) Category *category;
+@property (nullable, nonatomic, retain) Project *project;
+```
+
 ## Public methods
 
 Returns new refund
