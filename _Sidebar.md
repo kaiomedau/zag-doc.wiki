@@ -31,8 +31,12 @@
 ### Core Data References
 [ZAGCData](ZAGCData)
 * [ZAGCoreData](ZAGCoreData)
+  * [Category](Category)
+  * [Icon](Icon)
+  * [Project](Project)
   * [Refund](Refund#refund)
   * [RefundGroup](Refund#refundgroup)
+  * [User](User)
 
 
 ### Utilities References
