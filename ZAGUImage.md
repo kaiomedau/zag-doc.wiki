@@ -3,7 +3,7 @@
 ```
 
 ## Public methods
-//Saves the given image to documents folder and return it's path
+Saves the given image to documents folder and return it's path
 ```objective-c
 + (nonnull NSString *)saveImageToDocumentsFolder:(nonnull UIImage *)image;
 ```
