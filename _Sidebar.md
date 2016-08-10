@@ -1,6 +1,11 @@
 ### Classes References
+#### Controllers
 [ZAGViewController](ZAGViewController)
   * [ZAGSelectorViewController](ZAGSelectorViewController)
+
+#### Outlets
+[ZAGCard](ZAGCard)
+
 
 ### Protocol References
 [ZAGCardDelegate](ZAGCard)
