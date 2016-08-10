@@ -8,6 +8,8 @@ First controller to be called when the application finishes its loading. The **R
 
 ## Core initialisations 
 * ZAG Core Data
+
+#### Under development
 * [ ] Check session status
 * [ ] Check user status
 * [ ] Load first time content
