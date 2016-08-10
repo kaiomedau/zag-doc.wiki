@@ -6,6 +6,7 @@
   * [ZAGSelectorViewController](ZAGSelectorViewController)
   * [rootViewController](rootViewController)
   * [InputViewController](InputViewController)
+  * [historyViewController](historyViewController)
 
 **Outlets**
 
