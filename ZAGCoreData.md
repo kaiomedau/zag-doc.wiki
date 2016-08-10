@@ -5,14 +5,6 @@
 ***
 
 ## Public methods
-- +sharedInstance
-- -initManagedDocument:
-- -mainContext
-- -save
-- -rowCount:
-
-***
-
 Singleton initialiser 
 ```objective-c
 + (nonnull id)sharedInstance;
