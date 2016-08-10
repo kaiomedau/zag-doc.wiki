@@ -24,13 +24,15 @@
 
 ### TypeDef References
 [ZAGSelectorType](ZAGSelectorViewController)
-
+[RefundStatus](Refund#refundstatus)
+[RefundGroupStatus](Refund#refundgroupstatus)
 
 
 ### Core Data References
 [ZAGCData](ZAGCData)
 * [ZAGCoreData](ZAGCoreData)
-
+  * [Refund](Refund#refund)
+  * [RefundGroup](Refund#refundgroup)
 
 
 ### Utilities References
