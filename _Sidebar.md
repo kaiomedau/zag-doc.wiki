@@ -7,6 +7,7 @@
   * [rootViewController](rootViewController)
   * [InputViewController](InputViewController)
   * [historyViewController](historyViewController)
+  * [HistoryDetailsViewController](HistoryDetailsViewController)
 
 **Outlets**
 
