@@ -16,7 +16,7 @@
 
 
 
-### TypeDefs References
+### TypeDef References
 [ZAGSelectorType](ZAGSelectorViewController)
 
 
