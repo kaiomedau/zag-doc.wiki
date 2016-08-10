@@ -39,3 +39,29 @@ To register custom notifications just declare the `registerForNotifications` met
 }
 ```
 >Check [ZAGUNotification](ZAGUNotification) page for more info on ZAG notifications
+
+***
+
+## ZAGFetchViewController
+```objective-c
+@interface ZAGFetchViewController : ZAGViewController
+```
+
+Handles partial NSFetchRequest implementation
+
+### Public properties
+```objective-c
+//Fetch Results Controller
+@property (nonatomic, strong, nullable) NSFetchedResultsController * fetchedResultsController;
+//TableView
+@property (nonatomic, weak, nullable) UITableView * tableView;
+@property (nonatomic, readwrite) BOOL groupSectionRows;
+```
+
+***
+
+### Public methods
+Evoked once a Refund is created
+```objective-c
+- (void)newRefundAdded; 
+```
