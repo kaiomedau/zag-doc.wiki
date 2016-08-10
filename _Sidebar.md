@@ -2,6 +2,7 @@
 **Controllers**
 
 [ZAGViewController](ZAGViewController)
+  * [ZAGFetchViewController](ZAGViewController#zagfetchviewcontroller)
   * [ZAGSelectorViewController](ZAGSelectorViewController)
   * [rootViewController](rootViewController)
   * [InputViewController](InputViewController)
