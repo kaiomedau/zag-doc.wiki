@@ -2,7 +2,25 @@
 @interface Project : NSManagedObject
 ```
 
-Handles projects related data
+Handle project related data
+
+***
+
+## CoreData Properties
+```objective-c
+@property (nullable, nonatomic, retain) NSNumber *id;
+@property (nullable, nonatomic, retain) NSString *name;
+@property (nullable, nonatomic, retain) Icon *icon;
+@property (nullable, nonatomic, retain) NSSet<Refund *> *refund;
+```
+
+## CoreData Generated Accessors
+```objective-c
+- (void)addRefundObject:(Refund *)value;
+- (void)removeRefundObject:(Refund *)value;
+- (void)addRefund:(NSSet<Refund *> *)values;
+- (void)removeRefund:(NSSet<Refund *> *)values;
+```
 
 ***
 
