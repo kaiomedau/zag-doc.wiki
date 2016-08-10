@@ -10,7 +10,7 @@ Handles projects related data
 Creates project with given data
 ```objective-c
 + (nullable Project *)project:(nullable NSDictionary*)data;
-``
+```
 
 Add or update all given projects
 ```objective-c
