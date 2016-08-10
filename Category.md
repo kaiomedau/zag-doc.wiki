@@ -2,6 +2,14 @@
 @interface Category : NSManagedObject
 ```
 
+## CoreData Properties
+```objective-c
+@property (nullable, nonatomic, retain) NSNumber *id;
+@property (nullable, nonatomic, retain) NSString *name;
+@property (nullable, nonatomic, retain) Icon *icon;
+@property (nullable, nonatomic, retain) NSSet<Refund *> *refund;
+```
+
 ## Public methods
 Create category with given data
 ```objective-c
