@@ -3,11 +3,11 @@
 
 [ZAGViewController](ZAGViewController)
   * [ZAGFetchViewController](ZAGViewController#zagfetchviewcontroller)
-  * [ZAGSelectorViewController](ZAGSelectorViewController)
   * [rootViewController](rootViewController)
   * [InputViewController](InputViewController)
   * [historyViewController](historyViewController)
   * [HistoryDetailsViewController](HistoryDetailsViewController)
+  * [ZAGSelectorViewController](ZAGSelectorViewController)
 
 **Outlets**
 
