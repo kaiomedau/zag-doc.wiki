@@ -14,14 +14,6 @@ Handle project related data
 @property (nullable, nonatomic, retain) NSSet<Refund *> *refund;
 ```
 
-## CoreData Generated Accessors
-```objective-c
-- (void)addRefundObject:(Refund *)value;
-- (void)removeRefundObject:(Refund *)value;
-- (void)addRefund:(NSSet<Refund *> *)values;
-- (void)removeRefund:(NSSet<Refund *> *)values;
-```
-
 ***
 
 ## Public methods
