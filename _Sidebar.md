@@ -3,6 +3,7 @@
 
 [ZAGViewController](ZAGViewController)
   * [ZAGSelectorViewController](ZAGSelectorViewController)
+  * [rootViewController](rootViewController)
 
 **Outlets**
 
