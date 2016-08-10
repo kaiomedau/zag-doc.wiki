@@ -13,6 +13,7 @@
 **Outlets**
 
 [ZAGCard](ZAGCard)
+[ZAGButton](ZAGButton)
 
 
 ### Protocol References
