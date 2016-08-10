@@ -4,6 +4,7 @@
 [ZAGViewController](ZAGViewController)
   * [ZAGSelectorViewController](ZAGSelectorViewController)
   * [rootViewController](rootViewController)
+  * [InputViewController](InputViewController)
 
 **Outlets**
 
