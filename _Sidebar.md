@@ -1,13 +1,16 @@
 ### Classes References
 [ZAGViewController](ZAGViewController)
 
+### Protocol References
+[ZAGCardDelegate](ZAGCard)
+[ZAGSelectorDelegate](ZAGSelectorViewController)
+
+### TypeDefs References
+[ZAGSelectorType](ZAGSelectorViewController)
+
 ### Core Data References
 [ZAGCData](ZAGCData)
 * [ZAGCoreData](ZAGCoreData)
-
-### Protocol References
-[ZAGCardDelegate](ZAGCard)
-[ZAGSelectorDelegate](#)
 
 ### Utilities References
 [ZAGUtilities](ZAGUtilities)
