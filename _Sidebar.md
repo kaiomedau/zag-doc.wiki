@@ -6,7 +6,7 @@
 * [ZAGCoreData](ZAGCoreData)
 
 ### Protocol References
-[ZAGCardDelegate](#)
+[ZAGCardDelegate](ZAGCard)
 [ZAGSelectorDelegate](#)
 
 ### Utilities References
