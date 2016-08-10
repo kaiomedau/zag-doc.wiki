@@ -18,5 +18,5 @@
 * [ZAGUColor](ZAGUColor)
 * [ZAGUDate](ZAGUDate)
 * [ZAGUImage](ZAGUtilities)
-* [ZAGUNumber](ZAGUtilities)
+* [ZAGUNumber](ZAGUNumber)
 * [ZAGUNotification](ZAGUNotification)
