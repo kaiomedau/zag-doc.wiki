@@ -7,16 +7,6 @@ Handle all color related actions
 ***
 
 ## Public methods
-* Colors
-  * + greenColor
-  * + redColor 
-  * + yellowColor
-  * + purpleColor
-  * + purpleLightColor
-* + colorForRefundStatus
-* + colorForRefundGroupStatus
-
-
 Return color from the ZAG pallet
 ```objective-c
 + (nonnull UIColor *)greenColor;        //GREEN
@@ -24,6 +14,8 @@ Return color from the ZAG pallet
 + (nonnull UIColor *)yellowColor;       //YELLOW
 + (nonnull UIColor *)purpleColor;       //PURPLE
 + (nonnull UIColor *)purpleLightColor;  //PURPLE LIGHT
++ (nonnull UIColor *)purpleDarkColor;   //PURPLE LIGHT
++ (nonnull UIColor *)grayPurpleLightColor; //GRAY PURPLE LIGHT
 ```
 
 Return a specific color for the given refund status
