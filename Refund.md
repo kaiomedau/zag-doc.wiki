@@ -76,8 +76,7 @@ Returns the status of this refund
 - (RefundStatus)getStatus;
 ```
 
-Returns the actual refund MONEY value
-In case of distance type, it will convert the amount before returning
+Returns the actual refund MONEY value. In case of distance type, it will convert the amount before returning
 ```objective-c
 - (nullable NSDecimalNumber *)refundValue;
 ```
