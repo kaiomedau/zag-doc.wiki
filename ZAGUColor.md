@@ -18,6 +18,12 @@ Return color from the ZAG pallet
 + (nonnull UIColor *)grayPurpleLightColor; //GRAY PURPLE LIGHT
 ```
 
+Returns a completely random color
+```objective-c
++ (nonnull UIColor *)randomColor;
+```
+
+
 Return a specific color for the given refund status
 ```objective-c
 //Takes RefundStatus
