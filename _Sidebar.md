@@ -13,24 +13,20 @@
 
 **Outlets**
 
-[ZAGCard](ZAGCard)
-
-[ZAGButton](ZAGButton)
+* [ZAGCard](ZAGCard#zagcard)
+* [ZAGButton](ZAGButton)
 
 
 ### Protocol References
-[ZAGCardDelegate](ZAGCard)
-
-[ZAGSelectorDelegate](ZAGSelectorViewController)
+* [ZAGCardDelegate](ZAGCard#zagcarddelegate)
+* [ZAGSelectorDelegate](ZAGSelectorViewController)
 
 
 
 ### TypeDef References
-[ZAGSelectorType](ZAGSelectorViewController)
-
-[RefundStatus](Refund#refundstatus)
-
-[RefundGroupStatus](Refund#refundgroupstatus)
+* [ZAGSelectorType](ZAGSelectorViewController)
+* [RefundStatus](Refund#refundstatus)
+* [RefundGroupStatus](Refund#refundgroupstatus)
 
 
 ### Core Data References
