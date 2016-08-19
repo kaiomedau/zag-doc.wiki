@@ -64,6 +64,11 @@ Load from nib, set delegate and return card
 + (nonnull ZAGCard *)cardWithDelegate:(nonnull id<ZAGCardDelegate>)delegate;
 ```
 
+Load a specific ZAGCard subclass card
+```objective-c
++ (nullable ZAGCard *)cardOfClass:(_Nonnull Class)class withDelegate:(nonnull id<ZAGCardDelegate>)delegate;
+```
+
 Refresh the card and apply the given object configurations
 ```objective-c
 // Configurations
