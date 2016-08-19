@@ -70,6 +70,11 @@ Refresh the card and apply the given object configurations
 - (void)refreshCard:(nullable id)object;
 ```
 
+Forces tap delegate triggering
+```objective-c
+- (void)cardTapped;
+```
+
 Returns the card content
 ```objective-c
 - (nullable id)cardContent;
