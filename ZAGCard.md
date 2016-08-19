@@ -69,12 +69,6 @@ Refresh the card and apply the given object configurations
 - (void)refreshCard:(nullable id)object;
 ```
 
-Returns default card height
-```objective-c
-- (CGFloat)cardHeight;
-```
-
-
 Returns the card content
 ```objective-c
 - (nullable id)cardContent;
