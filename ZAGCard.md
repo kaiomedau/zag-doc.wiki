@@ -48,6 +48,7 @@ Triggered when an **Description** type card is tapped
 ```objective-c
 @property (nonatomic, assign, nullable) id <ZAGCardDelegate> delegate; //Card delegate
 @property (nonatomic, strong, nullable) id content; //Card content object
+@property (nonatomic, readwrite) CGFloat defaultHeight; //Card initial height
 ```
 
 ***
@@ -72,6 +73,11 @@ Refresh the card and apply the given object configurations
 Returns the card content
 ```objective-c
 - (nullable id)cardContent;
+```
+
+Returns the card initial height
+```objective-c
+- (CGFloat)cardDefaultHeight;
 ```
 
 ***
