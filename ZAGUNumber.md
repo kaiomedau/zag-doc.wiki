@@ -3,9 +3,24 @@
 ```
 
 ## Public methods
-//Returns an formatted string for given decimal number
+Returns a formatted string for given decimal number
 ```objective-c
 + (nonnull NSString *)amountToString:(nonnull NSDecimalNumber *)number includeCurrencySymbol:(BOOL)symbol;
+```
+
+Returns a formattd string for given decimal number
+```objective-c
++ (nonnull NSString *)distanceToString:(nonnull NSDecimalNumber *)amount includeDeceimals:(BOOL)decimals;
+```
+
+Returns the money value for a given distance
+```objective-c
++ (nonnull NSDecimalNumber *)valueForDistance:(nonnull NSDecimalNumber *)distance;
+```
+
+Returns result btween resultMax and resultMin according to the variation max and min
+```objective-c
++ (float)valueBetweenMax:(float)max min:(float)min withResultMax:(float)resultMax resultMin:(float)resultMin andVariation:(float)variation;
 ```
 
 ***
