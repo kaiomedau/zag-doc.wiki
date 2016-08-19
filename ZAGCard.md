@@ -50,7 +50,7 @@ Triggered when an **Description** type card is tapped
 @property (nonatomic, strong, nullable) id content; //Card content object
 ```
 
-*** 
+***
 
 ### Public methods
 Load and return card from nib
@@ -68,6 +68,12 @@ Refresh the card and apply the given object configurations
 // Configurations
 - (void)refreshCard:(nullable id)object;
 ```
+
+Returns default card height
+```objective-c
+- (CGFloat)cardHeight;
+```
+
 
 Returns the card content
 ```objective-c
