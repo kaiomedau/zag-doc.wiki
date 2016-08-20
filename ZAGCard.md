@@ -69,6 +69,11 @@ Load a specific ZAGCard subclass card
 + (nullable ZAGCard *)cardOfClass:(_Nonnull Class)class withDelegate:(nonnull id<ZAGCardDelegate>)delegate;
 ```
 
+Returns the correct title for a given card
+```objective-c
++ (nullable NSString *)titleForCard:(nonnull ZAGCard *)card;
+```
+
 Refresh the card and apply the given object configurations
 ```objective-c
 // Configurations
