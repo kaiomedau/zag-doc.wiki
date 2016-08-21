@@ -47,3 +47,4 @@
 * [ZAGUImage](ZAGUImage)
 * [ZAGUNumber](ZAGUNumber)
 * [ZAGUNotification](ZAGUNotification)
+* [ZAGUHelper](ZAGUHelper)
