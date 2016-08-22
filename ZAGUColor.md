@@ -7,6 +7,11 @@ Handle all color related actions
 ***
 
 ## Public methods
+Return color with given RGB array and alpha
+```objective-c
++ (nonnull UIColor *)colorFromArray:(nonnull NSArray*)array alpha:(float)alpha;
+```
+
 Return color from the ZAG pallet
 ```objective-c
 + (nonnull UIColor *)greenColor;        //GREEN
