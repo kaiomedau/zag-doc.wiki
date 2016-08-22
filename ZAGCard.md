@@ -46,9 +46,12 @@ Triggered when an **Description** type card is tapped
 
 ### Public properties
 ```objective-c
-@property (nonatomic, assign, nullable) id <ZAGCardDelegate> delegate; //Card delegate
-@property (nonatomic, strong, nullable) id content; //Card content object
-@property (nonatomic, readwrite) CGFloat defaultHeight; //Card initial height
+@property (nonatomic, assign, nullable) id <ZAGCardDelegate> delegate;
+@property (nonatomic, strong, nullable) id content;
+@property (nonatomic, weak, nullable) UIView *tintView;
+@property (nonatomic, weak, nullable) ZAGCardTitle *title;
+@property (nonatomic, readwrite) CGFloat defaultHeight;
+@property (nonatomic, readwrite) CGPoint defaultPosition;
 ```
 
 ***
