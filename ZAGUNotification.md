@@ -27,6 +27,11 @@ Post a given notification to notification center
 + (void)notify:(NSString *)notification;
 ```
 
+Post notification and pass an object
+```objective-c
++ (void)notify:(NSString *)notification withObject:(nullable id)object
+```
+
 Remove single notification from observer
 ```objective-c
 + (void)stopNotification:(NSString *)notification observer:(id)observer;
