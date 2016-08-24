@@ -2,9 +2,16 @@
 @interface ContainerViewController : ZAGViewController
 ```
 
-Responsible for holding the two main controllers of ZAG app, the InputViewController and the HistoryViewController.
+Responsible for holding the two main controllers of ZAG app, the `InputViewController` and the `HistoryViewController`
 
-## Public properties
+## Public constants
+* **ZAG_PAGE_INPUT** - Input view controller page
+* **ZAG_PAGE_HISTORY** - History view controller page
+
+***
+
+## Public methods
+Slides swipeContainer to given `ZAG_PAGE_<PAGE>`
 ```objective-c
-@property (weak, nonatomic) IBOutlet UIScrollView *swipeContainer;
+- (void)slideToPage:(nonnull NSNumber *)page;
 ```
