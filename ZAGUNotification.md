@@ -14,11 +14,6 @@
 ***
 
 ## Public methods
-* + notification:observer:selector:
-* + notify:
-* + stopNotification:observer:
-* + stopAllNotifications:
-
 Register notification for a given observer
 ```objective-c
 + (void)notification:(NSString *)notification observer:(id)observer selector:(SEL)selector;
