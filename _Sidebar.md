@@ -27,6 +27,7 @@
 * [ZAGSelectorType](ZAGSelectorViewController)
 * [RefundStatus](Refund#refundstatus)
 * [RefundGroupStatus](Refund#refundgroupstatus)
+* [ZAGButtonState](ZAGButton#ZAGButtonState)
 
 
 ### Core Data References
