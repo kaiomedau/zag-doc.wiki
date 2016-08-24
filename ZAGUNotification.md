@@ -10,6 +10,7 @@
 * **ZAGNotificationRefundUpdated** - Triggered when refund is updated
 * **ZAGNotificationRefundSelected** - Triggered when a detail refund is selected    
 * **ZAGNotificationSlideToPage** - Triggered when the main container needs to change its page     
+
 ***
 
 ## Public methods
