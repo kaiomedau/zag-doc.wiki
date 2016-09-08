@@ -12,3 +12,10 @@ Handle user related data
 @property (nullable, nonatomic, retain) NSString *name;
 @property (nullable, nonatomic, retain) NSString *token;
 ```
+
+***
+
+## Public methods
+```objective-c
++ (nullable User *)getUser;
+```
