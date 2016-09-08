@@ -8,6 +8,7 @@ Status of a refund
 ***
 
 ## Public constants
+* **ZAGRefundTypeKey** - Refund type key
 * **ZAGRefundTypeMoney** - Refund of type Money
 * **ZAGRefundTypeDistance** - Refund of type Distance
 
@@ -15,7 +16,7 @@ Status of a refund
 
 ## Refund
 ```objective-c
-@interface Refund : NSManagedObject
+@interface Refund : ZAGNSManagedObject
 ```
 
 ## CoreData Properties
@@ -28,55 +29,66 @@ Status of a refund
 @property (nullable, nonatomic, retain) NSDate *dateRefund;
 @property (nullable, nonatomic, retain) NSDate *dateUpdate;
 @property (nullable, nonatomic, retain) NSNumber *id;
+@property (nullable, nonatomic, retain) NSNumber *month;
 @property (nullable, nonatomic, retain) NSString *rejectionReason;
 @property (nullable, nonatomic, retain) NSString *status;
 @property (nullable, nonatomic, retain) NSString *type;
 @property (nullable, nonatomic, retain) NSString *uuid;
-@property (nullable, nonatomic, retain) NSNumber *month;
 @property (nullable, nonatomic, retain) NSNumber *year;
+@property (nullable, nonatomic, retain) NSDate *dateDelete;
 @property (nullable, nonatomic, retain) Category *category;
 @property (nullable, nonatomic, retain) Project *project;
 ```
 
-## Public methods
-
-Returns new refund
+## Public static methods
+Create and return new refund
 ```objective-c
 + (nullable Refund *)refundWithAmount:(nonnull NSDecimalNumber *)amount type:(nullable NSString *)type project:(nullable Project *)project category:(nullable Category *)category receit:(nullable UIImage *)receit description:(nullable NSString *)description;
 ```
 
-Returns entity name
+Update and return refund
 ```objective-c
-+ (nonnull NSString *)entity;
-```
-
-Returns refund count
-```objective-c
-+ (int)count;
++ (nonnull Refund *)updateRefund:(nonnull Refund *)refund amount:(nonnull NSDecimalNumber *)amount type:(nullable NSString *)type project:(nullable Project *)project category:(nullable Category *)category receit:(nullable UIImage *)receit description:(nullable NSString *)description status:(nullable NSString *)status;
 ```
 
 Returns the total yet not paid
 ```objective-c
-+ (nonnull NSDecimalNumber *)openAmount;
++ (nullable NSDecimalNumber *)openCurrencyValue;
 ```
 
-Returns refund group containing total by month and year
+Return values by period
 ```objective-c
-+ (nullable RefundGroup *)amountByMonth:(int)month year:(int)year;
++ (nullable NSDecimalNumber *)openCurrencyValueByMonth:(int)month andYear:(int)year;
++ (nullable NSDecimalNumber *)toReceiveCurrencyValueByMonth:(int)month andYear:(int)year;
++ (nullable NSDecimalNumber *)paidCurrencyValueByMonth:(int)month andYear:(int)year;
++ (nullable NSDecimalNumber *)rejectedCurrencyValueByMonth:(int)month andYear:(int)year;
 ```
 
-Returns last refund created
+Return the first refund from given year
 ```objective-c
-+ (nullable Refund *)lastRefund;
++ (nullable Refund *)firstRefundByYear:(int)year;
 ```
 
-Returns the status of this refund
+Returns all refunds by a given year
 ```objective-c
-//Uses status and dateRefund attributes
++ (nullable NSArray *)refundsByYear:(int)year;
+```
+
+## Public methods
+Flag refund as deleted
+```objective-c
+- (void)setAsDeleted;
+```
+
+Return the status of a refund
+```objective-c
 - (RefundStatus)getStatus;
+- (BOOL)isRejected;
+- (BOOL)isDistanceType;
+- (BOOL)canBeUpdated;
 ```
 
-Returns the actual refund MONEY value. In case of distance type, it will convert the amount before returning
+Returns the actual refund MONEY value
 ```objective-c
 - (nullable NSDecimalNumber *)refundValue;
 ```
