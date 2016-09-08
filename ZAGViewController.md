@@ -10,10 +10,6 @@ It by default handles the `-registerForNotifications` and `-prefersStatusBarHidd
 ***
 
 ## Public methods
-- setGradientBackground:bottomColor:
-- registerForNotifications
-
-***
 Blend the given colours into a gradient and apply it to the controller view.
 ```objective-c
 - (void)setGradientBackground:(nonnull UIColor*)topColor bottomColor:(nonnull UIColor*)bottomColor
@@ -22,6 +18,11 @@ Blend the given colours into a gradient and apply it to the controller view.
 Handle notification registering. Called from controller `-viewDidLoad` method.
 ```objective-c
 - (void)registerForNotifications;
+```
+
+Remove the keyboard
+```objective-c
+- (void)dismissKeyboard;
 ```
 
 ***
@@ -64,4 +65,8 @@ Handles partial NSFetchRequest implementation
 Evoked once a Refund is created
 ```objective-c
 - (void)newRefundAdded; 
+```
+
+```objective-c
+- (void)refundRemoved;
 ```
