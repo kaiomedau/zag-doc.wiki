@@ -2,15 +2,26 @@
 @interface ZAGUImage : ZAGUtility
 ```
 
+## Public contants
+* **ZAGImageTypePNG**
+* **ZAGImageTypeJPEG**
+
+***
+
 ## Public methods
-Saves the given image to documents folder and return it's path
+Saves given image to documents folder and return it's path
 ```objective-c
-+ (nonnull NSString *)saveImageToDocumentsFolder:(nonnull UIImage *)image;
++ (nonnull NSString *)saveImageToDocumentsFolder:(nonnull UIImage *)image type:(nonnull NSString *)type;
+```
+
+Delete image with given name and type
+```objective-c
++ (void)deleteImageNamed:(nonnull NSString *)name ofType:(nonnull NSString *)type;
 ```
 
 Load and returns image from given path
 ```objective-c
-+ (nullable UIImage *)imageNamed:(nonnull NSString *)name;
++ (nullable UIImage *)imageNamed:(nonnull NSString *)name ofType:(nonnull NSString *)type;
 ```
 
 ***
