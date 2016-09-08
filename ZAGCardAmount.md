@@ -1,6 +1,9 @@
 ```objective-c
 @interface ZAGCardAmount : ZAGCard
 ```
+> **Note**: This class is linked to `ZAGCardAmount.xib` file
+
+*** 
 
 ## Public methods
 Return the card amount - typed or set
