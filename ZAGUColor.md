@@ -14,13 +14,18 @@ Return color with given RGB array and alpha
 
 Return color from the ZAG pallet
 ```objective-c
-+ (nonnull UIColor *)greenColor;        //GREEN
-+ (nonnull UIColor *)redColor;          //RED
-+ (nonnull UIColor *)yellowColor;       //YELLOW
-+ (nonnull UIColor *)purpleColor;       //PURPLE
-+ (nonnull UIColor *)purpleLightColor;  //PURPLE LIGHT
-+ (nonnull UIColor *)purpleDarkColor;   //PURPLE LIGHT
-+ (nonnull UIColor *)grayPurpleLightColor; //GRAY PURPLE LIGHT
++ (nonnull UIColor *)whiteColor;        
++ (nonnull UIColor *)whiteColorWithAlpha:(float)alpha;
++ (nonnull UIColor *)greenColor;
++ (nonnull UIColor *)greenColorWithAlpha:(float)alpha;
++ (nonnull UIColor *)redColor;
++ (nonnull UIColor *)redColorWithAlpha:(float)alpha;
++ (nonnull UIColor *)yellowColor;
++ (nonnull UIColor *)purpleColor;
++ (nonnull UIColor *)purpleLightColor;
++ (nonnull UIColor *)purpleDarkColor;
++ (nonnull UIColor *)grayPurpleLightColor;
++ (nonnull UIColor *)grayColor;
 ```
 
 Returns a completely random color
