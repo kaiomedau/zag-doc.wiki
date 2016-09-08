@@ -21,16 +21,6 @@ Add or update all given categories
 + (void)populateCategoryEntity:(nonnull NSArray *)categories;
 ```
 
-Returns entity name
-```objective-c
-+ (nonnull NSString *)entity;
-```
-
-Returns the first category from list
-```objective-c
-+ (nullable Category *)firstCategory;
-```
-
 Returns the last used category or first category in alphabetic order
 ```objective-c
 + (nonnull Category *)category;
