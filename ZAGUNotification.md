@@ -6,10 +6,13 @@
 
 ## Public constants
 * **ZAGNotificationRefundAdded** - Triggered when new refund is added
-* **ZAGNotificationRefundRemoved**  - Triggered when refund is removed
+* **ZAGNotificationRefundRemoved** - Triggered when refund is removed
 * **ZAGNotificationRefundUpdated** - Triggered when refund is updated
-* **ZAGNotificationRefundSelected** - Triggered when a detail refund is selected    
-* **ZAGNotificationSlideToPage** - Triggered when the main container needs to change its page     
+* **ZAGNotificationRefundSelected** - Triggered when a detail refund is selected
+* **ZAGNotificationRefundTypeChanged** - Triggered when the refund type button is pressed
+* **ZAGNotificationSlideToPage** - Triggered when the main container needs to change its page
+* **ZAGNotificationDidSlideToPage** - Triggered when the main container finish changing page
+* **ZAGNotificationHistoryPresentLastDetails** - Triggered when refund editing ends
 
 ***
 
