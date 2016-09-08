@@ -1,5 +1,5 @@
 ```objective-c
-@interface Project : NSManagedObject
+@interface Project : ZAGNSManagedObject
 ```
 
 Handle project related data
@@ -25,17 +25,6 @@ Creates project with given data
 Add or update all given projects
 ```objective-c
 + (void)populateProjectEntity:(nonnull NSArray *)categories;
-```
-
-
-Returns entity name
-```objective-c
-+ (nonnull NSString *)entity;
-```
-
-Returns the first project in alphabetic order
-```objective-c
-+ (nullable Project *)fistProject;
 ```
 
 Returns the last used project or first project in alphabetic order
