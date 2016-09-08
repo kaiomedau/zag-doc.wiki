@@ -44,6 +44,16 @@ Set the type for a previous created selector view controller
 - (void)setSelectorType:(ZAGSelectorType)selectorType;
 ```
 
+Set start position
+```objective-c
+- (void)setInitialPositionY:(CGFloat)position;
+```
+
+Set cells height
+```objective-c
+- (void)setMenuCellHeight:(CGFloat)menuCellHeight;
+```
+
 ***
 
 ## Usage
