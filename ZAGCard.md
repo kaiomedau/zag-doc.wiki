@@ -9,28 +9,11 @@ Triggered every time a card is touched
 - (void)ZAGCardTapped:(nonnull ZAGCard *)card;
 ```
 
-Triggered when an **Amount** type card is tapped
 ```objective-c
 - (void)ZAGCardAmountTapped:(nonnull ZAGCard *)card;
-```
-
-Triggered when an **Project** type card is tapped
-```objective-c
 - (void)ZAGCardProjectTapped:(nonnull ZAGCard *)card;
-```
-
-Triggered when an **Category** type card is tapped
-```objective-c
 - (void)ZAGCardCategoryTapped:(nonnull ZAGCard *)card;
-```
-
-Triggered when an **Receit** type card is tapped
-```objective-c
 - (void)ZAGCardReceitTapped:(nonnull ZAGCard *)card;
-```
-
-Triggered when an **Description** type card is tapped
-```objective-c
 - (void)ZAGCardDescriptionTapped:(nonnull ZAGCard *)card;
 ```
 
@@ -49,46 +32,51 @@ Triggered when an **Description** type card is tapped
 @property (nonatomic, assign, nullable) id <ZAGCardDelegate> delegate;
 @property (nonatomic, strong, nullable) id content;
 @property (nonatomic, weak, nullable) UIView *tintView;
-@property (nonatomic, weak, nullable) ZAGCardTitle *title;
 @property (nonatomic, readwrite) CGFloat defaultHeight;
 @property (nonatomic, readwrite) CGPoint defaultPosition;
+@property (nonatomic, weak, nullable) ZAGCardTitle *cardTitle;
 ```
 
 ***
 
-### Public methods
+### Public static methods
 Load and return card from nib
 ```objective-c
 + (nonnull ZAGCard *)card;
 ```
 
-Load from nib, set delegate and return card
+Load, set delegate and return card
 ```objective-c
 + (nonnull ZAGCard *)cardWithDelegate:(nonnull id<ZAGCardDelegate>)delegate;
 ```
 
-Load a specific ZAGCard subclass card
+Create an specific ZAGCard subclass card
 ```objective-c
 + (nullable ZAGCard *)cardOfClass:(_Nonnull Class)class withDelegate:(nonnull id<ZAGCardDelegate>)delegate;
 ```
 
+
+#### Card title
 Returns the correct title for a given card
 ```objective-c
 + (nullable NSString *)titleForCard:(nonnull ZAGCard *)card;
 ```
 
-Refresh the card and apply the given object configurations
-```objective-c
-// Configurations
-- (void)refreshCard:(nullable id)object;
-```
-
-Forces tap delegate triggering
+#### Notifications
+Force TAP delegate triggering
 ```objective-c
 - (void)cardTapped;
 ```
 
-Returns the card content
+#### Configurations
+Updates the card with given object
+```objective-c
+- (void)refreshCard:(nullable id)object;
+- (void)updateDefaultPositionY:(CGFloat)positionY;
+```
+
+#### Content
+Return the card content on hold
 ```objective-c
 - (nullable id)cardContent;
 ```
